@@ -6,7 +6,7 @@ const app=initializeApp({apiKey:"AIzaSyDHcp44KXR6Gax_Vf3fwdinWBgJB4l_92Y",authDo
 export const auth=getAuth(app);
 export const db=getFirestore(app);
 
-const EMAIL_DOMAIN="players.playverse.invalid";
+const EMAIL_DOMAIN="playverse.user";
 const AVATAR_SVG="<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\" width=\"128\" height=\"128\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#8b7dff\"/><stop offset=\"1\" stop-color=\"#4a3bd6\"/></linearGradient><clipPath id=\"c\"><circle cx=\"64\" cy=\"64\" r=\"64\"/></clipPath></defs><circle cx=\"64\" cy=\"64\" r=\"64\" fill=\"url(#bg)\"/><g clip-path=\"url(#c)\" fill=\"#ece9ff\"><circle cx=\"64\" cy=\"48\" r=\"22\"/><ellipse cx=\"64\" cy=\"118\" rx=\"40\" ry=\"32\"/></g></svg>";
 
 export const AVATARS={
