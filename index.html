@@ -91,6 +91,44 @@ footer{text-align:center;color:var(--mut);font-size:12px;margin-top:30px}
 .dc-btn:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(88,101,242,.6)}
 .dc-btn:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
 .dc-btn svg{width:20px;height:20px;fill:currentColor}
+.navr{display:flex;align-items:center;gap:10px}
+.pbtn{width:40px;height:40px;padding:0;border-radius:50%;border:2px solid var(--acc);background:var(--card);overflow:hidden;cursor:pointer;box-shadow:0 4px 14px var(--glow)}
+.pbtn[hidden]{display:none}
+.pbtn img{display:block;width:100%;height:100%}
+.pbtn:focus-visible,.atab:focus-visible,.abtn:focus-visible,.plink:focus-visible,.pclose:focus-visible,.pavs label:focus-within{outline:3px solid var(--acc);outline-offset:3px}
+.auth{max-width:340px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;box-shadow:0 10px 30px var(--glow);text-align:left}
+.atabs{display:flex;gap:6px;background:var(--bg);border-radius:999px;padding:4px}
+.atab{flex:1;border:0;background:none;color:var(--mut);font-weight:700;font-size:14px;padding:9px 0;border-radius:999px;cursor:pointer}
+.atab.on{background:linear-gradient(90deg,var(--acc),var(--acc2));color:#fff}
+.auth label,#pform label{display:block;margin-top:12px;font-size:13px;font-weight:600;color:var(--mut)}
+.auth label[hidden]{display:none}
+.auth input:not([type=checkbox]),#pform input:not([type=radio]){display:block;width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:16px;font-family:inherit}
+.auth input:focus,#pform input:focus{outline:2px solid var(--acc);outline-offset:1px}
+.auth .show{display:flex;align-items:center;gap:8px;font-weight:500;font-size:13px}
+.abtn{display:block;width:100%;margin-top:14px;border:0;border-radius:999px;padding:13px 22px;font-size:16px;font-weight:700;color:#fff;background:linear-gradient(90deg,var(--acc),var(--acc2));cursor:pointer;box-shadow:0 6px 20px var(--glow)}
+.abtn:disabled{opacity:.7;cursor:wait}
+.auth .hint,#pform .hint{text-align:center}
+.plink{display:block;margin:12px auto 0;background:none;border:0;color:var(--acc2);font-size:14px;font-weight:600;cursor:pointer;padding:8px 10px;border-radius:8px}
+dialog{border:1px solid var(--line);border-radius:22px;padding:0;background:var(--card);color:var(--ink);width:min(380px,calc(100vw - 32px));box-shadow:0 20px 60px rgba(0,0,0,.4)}
+dialog::backdrop{background:rgba(8,8,24,.6)}
+.pbox{position:relative;padding:26px 22px 22px;text-align:center}
+.pclose{position:absolute;top:10px;right:10px;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.ptitle{margin:0 0 14px;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--mut);font-weight:700}
+.pav{width:96px;height:96px;border-radius:50%;display:block;margin:0 auto 14px;border:3px solid var(--acc)}
+.pinfo{margin:0;text-align:left;display:grid;gap:10px}
+.pinfo div{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:8px}
+.pinfo dt{color:var(--mut);font-size:13px}
+.pinfo dd{margin:0;font-weight:700;font-size:14px;text-align:right;overflow-wrap:anywhere}
+#pform{text-align:left;margin-top:6px}
+.plabel{margin:14px 0 6px;font-size:13px;font-weight:600;color:var(--mut)}
+.pavs{display:flex;flex-wrap:wrap;gap:10px}
+.pavs label{margin:0;cursor:pointer;border-radius:50%}
+.pavs input{position:absolute;opacity:0;pointer-events:none}
+.pavs img{display:block;width:56px;height:56px;border-radius:50%;border:3px solid transparent}
+.pavs input:checked+img{border-color:var(--acc)}
+.prow{display:flex;align-items:center;gap:10px}
+.prow .abtn{flex:1}
+.prow .plink{margin:14px 0 0}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media (max-width:640px){.dc{flex-wrap:wrap;padding:20px}.dc-btn{width:100%;justify-content:center}}
 </style>
@@ -98,16 +136,25 @@ footer{text-align:center;color:var(--mut);font-size:12px;margin-top:30px}
 <body class="out">
 <div class="orb o1"></div><div class="orb o2"></div>
 <main>
-<nav><div class="brand">Play<b>verse</b></div><button class="tbtn" id="tbtn" aria-label="Toggle theme">🌙</button></nav>
+<nav><div class="brand">Play<b>verse</b></div><div class="navr"><button class="pbtn" id="pbtn" type="button" hidden aria-label="Open your profile"><img id="pbtnimg" alt="" width="40" height="40"></button><button class="tbtn" id="tbtn" aria-label="Toggle theme">🌙</button></div></nav>
 <section class="hero">
 <h1 class="logo">PLAYVERSE</h1>
 <p class="tag">One universe. Endless games with friends.</p>
 <p class="desc">Playverse is a studio of fast, friendly multiplayer games — cricket, word mysteries, board battles and more. Create a room, share the code, and play together on separate phones in seconds.</p>
 <div class="cta">
-<button class="gbtn" id="signin"><svg viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9 3.6l6.7-6.7C35.6 2.4 30.2 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.8 6C12.3 13.5 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.5 5.8c4.4-4.1 7.1-10.1 7.1-17.5z"/><path fill="#FBBC05" d="M10.4 28.7a14.5 14.5 0 0 1 0-9.4l-7.8-6A24 24 0 0 0 0 24c0 3.9.9 7.5 2.6 10.8l7.8-6.1z"/><path fill="#34A853" d="M24 48c6.2 0 11.4-2 15.2-5.5l-7.5-5.8c-2.1 1.4-4.700 2.300-7.700 2.300-6.300 0-11.700-4-13.600-9.700l-7.800 6C6.500 42.600 14.600 48 24 48z"/></svg>Sign in with Google</button>
-<span class="hint" id="hint">Sign in to unlock all games</span>
+<div class="auth" id="authbox">
+<div class="atabs" role="tablist"><button type="button" class="atab on" id="tabin" role="tab" aria-selected="true">Log in</button><button type="button" class="atab" id="tabup" role="tab" aria-selected="false">Sign up</button></div>
+<form id="aform" novalidate>
+<label for="fuser">Username<input id="fuser" autocomplete="username" maxlength="16" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="4 to 16 letters, numbers, _"></label>
+<label for="fdisp" id="fdwrap" hidden>Display name<input id="fdisp" maxlength="24" autocomplete="nickname" placeholder="What other players will see"></label>
+<label for="fpass">Password<input id="fpass" type="password" autocomplete="current-password" placeholder="At least 8 characters"></label>
+<label class="show"><input type="checkbox" id="fshow"> Show password</label>
+<button class="abtn" id="fgo" type="submit">Log in</button>
+<span class="hint" id="hint" role="status" aria-live="polite">Log in to unlock all games</span>
+</form>
 </div>
-<div class="who" id="who" style="display:none"><img id="av" alt="" width="30" height="30"><span id="nm"></span><button id="out">Sign out</button></div>
+</div>
+<div class="who" id="who" style="display:none"><span id="nm"></span></div>
 </section>
 
 <section class="gamesec" id="gamesec">
@@ -161,11 +208,11 @@ function setTheme(t){root.dataset.theme=t;try{localStorage.setItem("pv-theme",t)
 let saved=null;try{saved=localStorage.getItem("pv-theme")}catch(e){}
 setTheme(saved||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));
 $("tbtn").onclick=()=>setTheme(root.dataset.theme==="dark"?"light":"dark");
-$("signin").onclick=()=>{$("hint").textContent="Sign-in could not load. Check your connection and reload the page."};
+$("aform").onsubmit=e=>{e.preventDefault();$("hint").textContent="Sign-in could not load. Check your connection and reload the page."};
 
 function card(g,soon){
  const a=document.createElement(soon?"div":"a");a.className="g"+(soon?" soon":"");
- if(!soon){a.href=BASE+g.u;a.onclick=e=>{if(!signedIn){e.preventDefault();const h=$("hint");h.textContent="Sign in with Google to play";h.classList.remove("pulse");void h.offsetWidth;h.classList.add("pulse");$("signin").focus();$("signin").scrollIntoView({block:"center",behavior:"smooth"})}}}
+ if(!soon){a.href=BASE+g.u;a.onclick=e=>{if(!signedIn){e.preventDefault();const h=$("hint");h.textContent="Log in or sign up to play";h.classList.remove("pulse");void h.offsetWidth;h.classList.add("pulse");$("fuser").focus();$("fuser").scrollIntoView({block:"center",behavior:"smooth"})}}}
  const bg=soon?"linear-gradient(135deg,var(--line),var(--card))":`linear-gradient(135deg,${g.c[0]},${g.c[1]})`;
  a.innerHTML=`<div class="art" style="background:${bg}">${g.e}</div><div class="info"><b>${g.n}</b><span>${g.d}</span>${soon?'<em class="badge">Stay tuned</em>':'<em class="play">Play ▶</em>'}</div>`;
  return a;
@@ -173,30 +220,127 @@ function card(g,soon){
 GAMES.forEach(g=>$("games").append(card(g)));
 SOON.forEach(g=>$("soon").append(card(g,1)));
 
-function show(u){
- signedIn=!!u;
- document.body.className=u?"in":"out";
- $("who").style.display=u?"flex":"none";
- if(u){$("nm").textContent="Hi, "+(u.displayName||"Player");if(u.photoURL)$("av").src=u.photoURL;else $("av").removeAttribute("src")}
- else{$("nm").textContent="";$("av").removeAttribute("src");$("hint").textContent="Sign in to unlock all games";$("hint").classList.remove("err");$("signin").disabled=false}
+function show(p){
+ signedIn=!!p;
+ document.body.className=p?"in":"out";
+ $("who").style.display=p?"flex":"none";
+ $("pbtn").hidden=!p;
+ if(p){$("nm").textContent="Hi, "+p.displayName;$("pbtnimg").src=p.avatarSrc}
+ else{$("nm").textContent="";$("pbtnimg").removeAttribute("src")}
 }
 </script>
 <script type="module">
-import{initializeApp}from"https://www.gstatic.com/firebasejs/12.4.0/firebase-app.js";
-import{getAuth,GoogleAuthProvider,signInWithPopup,signInWithRedirect,getRedirectResult,onAuthStateChanged,signOut}from"https://www.gstatic.com/firebasejs/12.4.0/firebase-auth.js";
-const app=initializeApp({apiKey:"AIzaSyDHcp44KXR6Gax_Vf3fwdinWBgJB4l_92Y",authDomain:"clue-rush-a7bbe.firebaseapp.com",projectId:"clue-rush-a7bbe",storageBucket:"clue-rush-a7bbe.firebasestorage.app",messagingSenderId:"439710542707",appId:"1:439710542707:web:b55e0a8f2c309b86e8b306"}),auth=getAuth(app);
-const hint=document.getElementById("hint");
-const fail=m=>{hint.textContent=m;hint.classList.add("err");document.getElementById("signin").disabled=false};
+import{watch,signUp,logIn,logOut,updateMyProfile,avatarSrc,AVATARS,usernameError,passwordError,displayError}from"./pv-auth.js";
+const $=id=>document.getElementById(id);
+const hint=$("hint");
+let mode="in",me=null;
+
+const say=(m,bad)=>{hint.textContent=m;hint.classList.toggle("err",!!bad)};
 const safeNext=n=>{if(!n)return null;try{const u=new URL(n,location.origin);if(u.origin!==location.origin||!u.pathname.startsWith("/")||u.pathname.startsWith("//"))return null;return u.pathname+u.search+u.hash}catch(e){return null}};
-onAuthStateChanged(auth,u=>{const ok=u&&!u.isAnonymous;if(ok){const n=safeNext(new URLSearchParams(location.search).get("next"));if(n){location.replace(n);return}}show(ok?u:null)});
-getRedirectResult(auth).catch(()=>fail("Sign-in failed. Please try again."));
-document.getElementById("signin").onclick=async()=>{const btn=document.getElementById("signin"),pr=new GoogleAuthProvider();btn.disabled=true;hint.classList.remove("err");hint.textContent="Opening Google…";
- try{await signInWithPopup(auth,pr)}catch(e){const c=e&&e.code;
-  if(c==="auth/popup-blocked"||c==="auth/operation-not-supported-in-this-environment"){try{await signInWithRedirect(auth,pr)}catch(e2){fail("Sign-in failed. Please try again.")}}
-  else if(c==="auth/popup-closed-by-user"||c==="auth/cancelled-popup-request"){hint.textContent="Sign in to unlock all games";btn.disabled=false}
-  else fail("Sign-in failed. Please try again.")}};
-document.getElementById("out").onclick=()=>signOut(auth).catch(()=>{});
+
+function setMode(m){
+ mode=m;
+ const up=m==="up";
+ $("tabin").classList.toggle("on",!up);$("tabup").classList.toggle("on",up);
+ $("tabin").setAttribute("aria-selected",String(!up));$("tabup").setAttribute("aria-selected",String(up));
+ $("fdwrap").hidden=!up;
+ $("fgo").textContent=up?"Create account":"Log in";
+ $("fpass").autocomplete=up?"new-password":"current-password";
+ say(up?"Pick a username (it cannot be changed later)":"Log in to unlock all games");
+}
+$("tabin").onclick=()=>setMode("in");
+$("tabup").onclick=()=>setMode("up");
+$("fshow").onchange=e=>{$("fpass").type=e.target.checked?"text":"password"};
+
+$("aform").onsubmit=async e=>{
+ e.preventDefault();
+ const u=$("fuser").value.trim(),p=$("fpass").value,d=$("fdisp").value.trim();
+ const err=mode==="up"?(usernameError(u)||displayError(d)||passwordError(p)):(usernameError(u)||!p?"Enter your username and password.":"");
+ if(err){say(err,true);return}
+ $("fgo").disabled=true;say("Please wait…");
+ try{mode==="up"?await signUp(u,p,d):await logIn(u,p)}
+ catch(x){say(x.message,true);$("fgo").disabled=false;return}
+ $("fpass").value="";$("fgo").disabled=false;
+};
+
+const dlg=$("pdlg");
+const fmtDate=d=>d?d.toLocaleDateString(undefined,{year:"numeric",month:"long",day:"numeric"}):"Unknown";
+function fillProfile(){
+ if(!me)return;
+ $("pav").src=avatarSrc(me.avatar);
+ $("pdisp").textContent=me.displayName;
+ $("puser").textContent=me.username;
+ $("pjoin").textContent=fmtDate(me.createdAt);
+}
+function viewMode(){$("pview").hidden=false;$("pform").hidden=true;$("pmsg").textContent=""}
+function editMode(){
+ $("pview").hidden=true;$("pform").hidden=false;$("pmsg").textContent="";$("pmsg").classList.remove("err");
+ $("pname").value=me.displayName;
+ $("pavs").innerHTML="";
+ Object.entries(AVATARS).forEach(([id,a])=>{
+  const l=document.createElement("label"),r=document.createElement("input"),i=document.createElement("img");
+  r.type="radio";r.name="pavatar";r.value=id;r.checked=id===me.avatar;
+  i.src=a.src;i.alt=a.name;
+  l.append(r,i);$("pavs").append(l);
+ });
+ $("pname").focus();
+}
+$("pbtn").onclick=()=>{if(!me)return;fillProfile();viewMode();dlg.showModal()};
+$("pclose").onclick=()=>dlg.close();
+dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
+$("pedit").onclick=editMode;
+$("pcancel").onclick=viewMode;
+$("pout").onclick=async()=>{dlg.close();await logOut()};
+$("pform").onsubmit=async e=>{
+ e.preventDefault();
+ const name=$("pname").value.trim(),sel=document.querySelector('input[name="pavatar"]:checked');
+ const err=displayError(name);
+ const pm=$("pmsg");
+ if(err){pm.textContent=err;pm.classList.add("err");return}
+ $("psave").disabled=true;pm.classList.remove("err");pm.textContent="Saving…";
+ try{await updateMyProfile({displayName:name,avatar:sel?sel.value:me.avatar})}
+ catch(x){pm.textContent=x.message;pm.classList.add("err");$("psave").disabled=false;return}
+ $("psave").disabled=false;fillProfile();viewMode();
+};
+
+watch(p=>{
+ me=p;
+ if(p){
+  const n=safeNext(new URLSearchParams(location.search).get("next"));
+  if(n){location.replace(n);return}
+  show({displayName:p.displayName,avatarSrc:avatarSrc(p.avatar)});
+  if(dlg.open)fillProfile();
+ }else{
+  if(dlg.open)dlg.close();
+  show(null);
+  $("fgo").disabled=false;
+  setMode(mode);
+ }
+});
 </script>
+<dialog id="pdlg" aria-labelledby="ptitle">
+<div class="pbox">
+<button type="button" class="pclose" id="pclose" aria-label="Close">✕</button>
+<p class="ptitle" id="ptitle">Your profile</p>
+<img class="pav" id="pav" alt="Your profile picture" width="96" height="96">
+<dl class="pinfo">
+<div><dt>Display name</dt><dd id="pdisp"></dd></div>
+<div><dt>Username</dt><dd id="puser"></dd></div>
+<div><dt>Joined</dt><dd id="pjoin"></dd></div>
+</dl>
+<div id="pview">
+<button type="button" class="abtn" id="pedit">Edit profile</button>
+<button type="button" class="plink" id="pout">Sign out</button>
+</div>
+<form id="pform" hidden novalidate>
+<label for="pname">Display name<input id="pname" maxlength="24" autocomplete="nickname"></label>
+<p class="plabel">Profile picture</p>
+<div class="pavs" id="pavs" role="radiogroup" aria-label="Profile picture"></div>
+<div class="prow"><button type="submit" class="abtn" id="psave">Save</button><button type="button" class="plink" id="pcancel">Cancel</button></div>
+<span class="hint" id="pmsg" role="status" aria-live="polite"></span>
+</form>
+</div>
+</dialog>
 <script>document.addEventListener("click",function(e){var b=e.target.closest("[data-copy]");if(!b)return;var t=b.dataset.copy,s=b.parentNode.querySelector(".cxcp");function say(m){if(s){s.textContent=m;setTimeout(function(){s.textContent=""},2000)}}function ok(){say("(copied ✓)")}function no(){say("(copy failed, please type it)")}try{navigator.clipboard.writeText(t).then(ok,no)}catch(x){no()}});</script>
 </body>
 </html>
