@@ -69,7 +69,7 @@ h2{font-size:15px;letter-spacing:2px;text-transform:uppercase;color:var(--mut);m
 .g.soon .art{filter:grayscale(.7)}
 .badge{font-style:normal;display:inline-block;margin-top:10px;font-size:11px;font-weight:700;color:var(--mut);border:1px solid var(--line);padding:5px 12px;border-radius:999px}
 .lock{display:none}
-body.in .cta{display:none}
+body.in .cta,body.load .cta{display:none}
 .hint.pulse{animation:pulse .6s}
 @keyframes pulse{30%{transform:scale(1.12);color:var(--acc)}}
 .footcopy{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-decoration:underline;font-weight:700}
@@ -135,7 +135,7 @@ dialog::backdrop{background:rgba(8,8,24,.6)}
 @media (max-width:640px){.dc{flex-wrap:wrap;padding:20px}.dc-btn{width:100%;justify-content:center}}
 </style>
 </head>
-<body class="out">
+<body class="load">
 <div class="orb o1"></div><div class="orb o2"></div>
 <main>
 <nav><div class="brand">Play<b>verse</b></div><div class="navr"><button class="pbtn" id="pbtn" type="button" hidden aria-label="Open your profile"><img id="pbtnimg" alt="" width="40" height="40"></button><button class="tbtn" id="tbtn" aria-label="Toggle theme">🌙</button></div></nav>
@@ -223,6 +223,7 @@ function card(g,soon){
 GAMES.forEach(g=>$("games").append(card(g)));
 SOON.forEach(g=>$("soon").append(card(g,1)));
 
+setTimeout(function(){if(document.body.classList.contains("load"))document.body.className="out"},5000);
 function show(p){
  signedIn=!!p;
  document.body.className=p?"in":"out";
