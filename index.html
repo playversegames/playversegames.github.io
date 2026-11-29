@@ -108,6 +108,8 @@ footer{text-align:center;color:var(--mut);font-size:12px;margin-top:30px}
 .abtn{display:block;width:100%;margin-top:14px;border:0;border-radius:999px;padding:13px 22px;font-size:16px;font-weight:700;color:#fff;background:linear-gradient(90deg,var(--acc),var(--acc2));cursor:pointer;box-shadow:0 6px 20px var(--glow)}
 .abtn:disabled{opacity:.7;cursor:wait}
 .auth .hint,#pform .hint{text-align:center}
+.lost{margin:14px 0 0;font-size:12.5px;line-height:1.5;color:var(--mut);text-align:center}
+.lost a{color:var(--acc2);font-weight:600}
 .plink{display:block;margin:12px auto 0;background:none;border:0;color:var(--acc2);font-size:14px;font-weight:600;cursor:pointer;padding:8px 10px;border-radius:8px}
 dialog{border:1px solid var(--line);border-radius:22px;padding:0;background:var(--card);color:var(--ink);width:min(380px,calc(100vw - 32px));box-shadow:0 20px 60px rgba(0,0,0,.4)}
 dialog::backdrop{background:rgba(8,8,24,.6)}
@@ -151,6 +153,7 @@ dialog::backdrop{background:rgba(8,8,24,.6)}
 <label class="show"><input type="checkbox" id="fshow"> Show password</label>
 <button class="abtn" id="fgo" type="submit">Log in</button>
 <span class="hint" id="hint" role="status" aria-live="polite">Log in to unlock all games</span>
+<p class="lost" id="lost">Lost your password? <a href="https://discord.gg/QmFJFek86z" target="_blank" rel="noopener">Join our Discord server</a> and ask an admin to reset it.</p>
 </form>
 </div>
 </div>
@@ -244,6 +247,7 @@ function setMode(m){
  $("tabin").classList.toggle("on",!up);$("tabup").classList.toggle("on",up);
  $("tabin").setAttribute("aria-selected",String(!up));$("tabup").setAttribute("aria-selected",String(up));
  $("fdwrap").hidden=!up;
+ $("lost").hidden=up;
  $("fgo").textContent=up?"Create account":"Log in";
  $("fpass").autocomplete=up?"new-password":"current-password";
  say(up?"Pick a username (it cannot be changed later)":"Log in to unlock all games");
