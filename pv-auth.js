@@ -63,7 +63,7 @@ onAuthStateChanged(auth,()=>{if(!busy)emit()});
 
 export function watch(cb){
   listeners.push(cb);
-  load(auth.currentUser).then(p=>{if(!busy)cb(p)});
+  auth.authStateReady().then(()=>load(auth.currentUser)).then(p=>{if(!busy)cb(p)});
 }
 
 export async function signUp(username,password,displayName){
