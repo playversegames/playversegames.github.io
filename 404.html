@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Page not found – Playverse</title>
+<meta name="description" content="This page does not exist. Head back to the Playverse homepage to find free multiplayer games.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#6c5cff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎮%3C/text%3E%3C/svg%3E">
+<script>(function(){try{var t=localStorage.getItem("pv-theme");if(!t)t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.setAttribute("data-theme",t)}catch(e){}})()</script>
+<style>
+:root{--bg:#f4f5ff;--card:#fff;--ink:#14142b;--mut:#5d5f80;--line:#dcdef5;--acc:#6c5cff;--acc2:#ff5c9d;--glow:rgba(108,92,255,.25);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0b1a;--card:#15152b;--ink:#f1f1ff;--mut:#9a9cc4;--line:#262647;--glow:rgba(108,92,255,.4);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b0b1a;--card:#15152b;--ink:#f1f1ff;--mut:#9a9cc4;--line:#262647;--glow:rgba(108,92,255,.4);color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;overflow-x:hidden}
+.orb{position:fixed;border-radius:50%;filter:blur(80px);opacity:.55;z-index:0;animation:float 14s ease-in-out infinite;pointer-events:none}
+.o1{width:320px;height:320px;background:var(--acc);top:-80px;left:-80px}
+.o2{width:280px;height:280px;background:var(--acc2);bottom:-60px;right:-60px;animation-delay:-6s}
+@keyframes float{50%{transform:translate(40px,30px) scale(1.15)}}
+header{position:relative;z-index:1;padding:18px}
+.brand{font-weight:800;letter-spacing:.5px;font-size:20px;color:var(--ink);text-decoration:none}
+.brand b{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+main{position:relative;z-index:1;flex:1;display:flex;align-items:center;justify-content:center;padding:16px 18px 56px}
+.box{width:100%;max-width:440px;text-align:center;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:40px 26px 34px;box-shadow:0 14px 44px var(--glow)}
+.code{margin:0;max-width:none;font-size:clamp(72px,24vw,112px);font-weight:900;line-height:1;letter-spacing:2px;background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+h1{margin:14px 0 8px;font-size:22px}
+p{margin:0 auto;max-width:320px;color:var(--mut);line-height:1.55;font-size:15px}
+.btn{display:inline-block;margin-top:26px;padding:14px 30px;border-radius:999px;background:linear-gradient(90deg,var(--acc),var(--acc2));color:#fff;font-weight:700;font-size:16px;text-decoration:none;box-shadow:0 8px 24px var(--glow)}
+.btn:active{transform:scale(.97)}
+.btn:focus-visible,.brand:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="orb o1"></div><div class="orb o2"></div>
+<header><a class="brand" href="/">Play<b>verse</b></a></header>
+<main>
+<div class="box">
+<p class="code" aria-hidden="true">404</p>
+<h1>Page not found</h1>
+<p>The page you are looking for does not exist, or it may have been moved.</p>
+<a class="btn" href="/">Back to homepage</a>
+</div>
+</main>
+</body>
+</html>
