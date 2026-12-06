@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Playverse – Free multiplayer games to play with friends</title>
+<meta name="description" content="Playverse is a studio of fast, free multiplayer games: hand cricket, word mysteries, board battles and more. Create a room, share the code and play with friends on separate phones in seconds.">
+<link rel="canonical" href="https://playversegames.github.io/">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#6c5cff">
+<meta name="google-site-verification" content="wSRQUKkHX9Q7EJh863jL0ODmH-tWQrU3Wd1RhTcSKds" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎮%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Playverse">
+<meta property="og:title" content="Playverse – Free multiplayer games to play with friends">
+<meta property="og:description" content="Playverse is a studio of fast, free multiplayer games: hand cricket, word mysteries, board battles and more. Create a room, share the code and play with friends on separate phones in seconds.">
+<meta property="og:url" content="https://playversegames.github.io/">
+<meta property="og:image" content="https://playversegames.github.io/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Playverse – Free multiplayer games to play with friends">
+<meta name="twitter:description" content="Playverse is a studio of fast, free multiplayer games: hand cricket, word mysteries, board battles and more. Create a room, share the code and play with friends on separate phones in seconds.">
+<meta name="twitter:image" content="https://playversegames.github.io/og-image.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Playverse","url":"https://playversegames.github.io/","description":"Playverse is a studio of fast, free multiplayer games: hand cricket, word mysteries, board battles and more. Create a room, share the code and play with friends on separate phones in seconds."}</script>
+<script>(function(){try{var t=localStorage.getItem("pv-theme");if(!t)t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.setAttribute("data-theme",t)}catch(e){}})()</script>
+<style>
+:root{--bg:#f4f5ff;--card:#fff;--ink:#14142b;--mut:#5d5f80;--line:#dcdef5;--acc:#6c5cff;--acc2:#ff5c9d;--glow:rgba(108,92,255,.25);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0b1a;--card:#15152b;--ink:#f1f1ff;--mut:#9a9cc4;--line:#262647;--glow:rgba(108,92,255,.4);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b0b1a;--card:#15152b;--ink:#f1f1ff;--mut:#9a9cc4;--line:#262647;--glow:rgba(108,92,255,.4);color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh;overflow-x:hidden;transition:background .3s,color .3s}
+.orb{position:fixed;border-radius:50%;filter:blur(80px);opacity:.55;z-index:0;animation:float 14s ease-in-out infinite;pointer-events:none}
+.o1{width:320px;height:320px;background:var(--acc);top:-80px;left:-80px}
+.o2{width:280px;height:280px;background:var(--acc2);bottom:-60px;right:-60px;animation-delay:-6s}
+@keyframes float{50%{transform:translate(40px,30px) scale(1.15)}}
+main{position:relative;z-index:1;max-width:1100px;margin:0 auto;padding:18px 18px 40px}
+nav{display:flex;justify-content:space-between;align-items:center}
+.brand{font-weight:800;letter-spacing:.5px;font-size:20px}
+.brand b{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.tbtn,.gbtn,.who button,.g,.dc-btn,.footcopy{-webkit-tap-highlight-color:transparent}
+.tbtn:focus-visible,.gbtn:focus-visible,.who button:focus-visible,.g:focus-visible,.footcopy:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.tbtn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;font-size:15px;cursor:pointer}
+.hero{text-align:center;padding:44px 0 28px}
+.logo{font-size:clamp(46px,13vw,92px);font-weight:900;line-height:1;margin:0;background:linear-gradient(90deg,var(--acc),var(--acc2),var(--acc));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite;filter:drop-shadow(0 8px 30px var(--glow))}
+@keyframes shine{to{background-position:200% center}}
+.tag{margin:14px 0 8px;font-size:18px;font-weight:600}
+.desc{max-width:560px;margin:0 auto;color:var(--mut);line-height:1.6;font-size:15px}
+.cta{margin-top:26px}
+.gbtn{display:inline-flex;align-items:center;gap:10px;background:#fff;color:#222;border:0;border-radius:999px;padding:13px 24px;font-size:16px;font-weight:600;cursor:pointer;box-shadow:0 6px 24px var(--glow);transition:transform .15s}
+.gbtn:active{transform:scale(.96)}
+.gbtn:disabled{opacity:.7;cursor:wait}
+.gbtn svg{width:20px;height:20px}
+.hint{display:block;margin-top:10px;font-size:12px;color:var(--mut)}
+.who{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:22px;font-size:14px}
+.who img{width:30px;height:30px;border-radius:50%;background:var(--line)}
+.who button{background:none;border:0;color:var(--acc2);cursor:pointer;font-size:14px;padding:8px 10px;border-radius:8px}
+h2{font-size:15px;letter-spacing:2px;text-transform:uppercase;color:var(--mut);margin:34px 0 14px}
+.row{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 18px;-webkit-overflow-scrolling:touch}
+.row::-webkit-scrollbar{height:6px}.row::-webkit-scrollbar-thumb{background:var(--line);border-radius:9px}
+.g{flex:0 0 190px;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;cursor:pointer;text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s;display:block}
+.g:hover{transform:translateY(-6px);box-shadow:0 14px 34px var(--glow)}
+.art{height:120px;display:grid;place-items:center;font-size:52px}
+.info{padding:12px 14px 16px}
+.info b{display:block;font-size:16px}
+.info span{font-size:12.5px;color:var(--mut);line-height:1.4;display:block;margin-top:4px}
+.play{font-style:normal;display:inline-block;margin-top:10px;font-size:12px;font-weight:700;color:#fff;background:linear-gradient(90deg,var(--acc),var(--acc2));padding:6px 14px;border-radius:999px}
+.g.soon{cursor:default;opacity:.8;border-style:dashed}
+.g.soon:hover{transform:none;box-shadow:none}
+.g.soon .art{filter:grayscale(.7)}
+.badge{font-style:normal;display:inline-block;margin-top:10px;font-size:11px;font-weight:700;color:var(--mut);border:1px solid var(--line);padding:5px 12px;border-radius:999px}
+.lock{display:none}
+body.in .cta,body.load .cta{display:none}
+.hint.pulse{animation:pulse .6s}
+@keyframes pulse{30%{transform:scale(1.12);color:var(--acc)}}
+.footcopy{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-decoration:underline;font-weight:700}
+.err{color:#e5484d}
+footer{text-align:center;color:var(--mut);font-size:12px;margin-top:30px}
+.dc{display:flex;align-items:center;gap:20px;margin:34px 0 0;padding:22px 24px;background:var(--card);border:1px solid var(--line);border-radius:22px;text-align:left;position:relative;overflow:hidden;box-shadow:0 10px 30px var(--glow)}
+.dc::before{content:"";position:absolute;inset:0;background:radial-gradient(520px 170px at 0% 0%,rgba(88,101,242,.16),transparent 70%);pointer-events:none}
+.dc>*{position:relative}
+.dc-ico{flex:0 0 56px;height:56px;border-radius:16px;display:grid;place-items:center;background:#5865f2;color:#fff;box-shadow:0 6px 18px rgba(88,101,242,.45)}
+.dc-ico svg{width:30px;height:30px;fill:currentColor}
+.dc-body{flex:1;min-width:0}
+.dc-eye{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:var(--mut)}
+.dc-eye i{width:7px;height:7px;border-radius:50%;background:#3ddc84}
+.dc-title{margin:6px 0;font-size:20px;line-height:1.25}
+.dc-text{margin:0;color:var(--mut);font-size:14px;line-height:1.55}
+.dc-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.dc-tags span{font-size:12px;font-weight:600;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:4px 11px}
+.dc-btn{flex:0 0 auto;display:inline-flex;align-items:center;gap:10px;background:#5865f2;color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:13px 22px;border-radius:14px;box-shadow:0 6px 18px rgba(88,101,242,.45);transition:transform .2s,box-shadow .2s}
+.dc-btn:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(88,101,242,.6)}
+.dc-btn:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.dc-btn svg{width:20px;height:20px;fill:currentColor}
+.navr{display:flex;align-items:center;gap:10px}
+.pbtn{width:40px;height:40px;padding:0;border-radius:50%;border:2px solid var(--acc);background:var(--card);overflow:hidden;cursor:pointer;box-shadow:0 4px 14px var(--glow)}
+.pbtn[hidden]{display:none}
+.pbtn img{display:block;width:100%;height:100%}
+.pbtn:focus-visible,.atab:focus-visible,.abtn:focus-visible,.plink:focus-visible,.pclose:focus-visible,.pavs label:focus-within{outline:3px solid var(--acc);outline-offset:3px}
+.auth{max-width:340px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;box-shadow:0 10px 30px var(--glow);text-align:left}
+.atabs{display:flex;gap:6px;background:var(--bg);border-radius:999px;padding:4px}
+.atab{flex:1;border:0;background:none;color:var(--mut);font-weight:700;font-size:14px;padding:9px 0;border-radius:999px;cursor:pointer}
+.atab.on{background:linear-gradient(90deg,var(--acc),var(--acc2));color:#fff}
+.auth label,#pform label{display:block;margin-top:12px;font-size:13px;font-weight:600;color:var(--mut)}
+.auth label[hidden]{display:none}
+.auth input:not([type=checkbox]),#pform input:not([type=radio]){display:block;width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:16px;font-family:inherit}
+.auth input:focus,#pform input:focus{outline:2px solid var(--acc);outline-offset:1px}
+.auth .show{display:flex;align-items:center;gap:8px;font-weight:500;font-size:13px}
+.abtn{display:block;width:100%;margin-top:14px;border:0;border-radius:999px;padding:13px 22px;font-size:16px;font-weight:700;color:#fff;background:linear-gradient(90deg,var(--acc),var(--acc2));cursor:pointer;box-shadow:0 6px 20px var(--glow)}
+.abtn:disabled{opacity:.7;cursor:wait}
+.auth .hint,#pform .hint{text-align:center}
+.lost{margin:14px 0 0;font-size:12.5px;line-height:1.5;color:var(--mut);text-align:center}
+.lost a{color:var(--acc2);font-weight:600}
+.plink{display:block;margin:12px auto 0;background:none;border:0;color:var(--acc2);font-size:14px;font-weight:600;cursor:pointer;padding:8px 10px;border-radius:8px}
+dialog{border:1px solid var(--line);border-radius:22px;padding:0;background:var(--card);color:var(--ink);width:min(380px,calc(100vw - 32px));box-shadow:0 20px 60px rgba(0,0,0,.4)}
+dialog::backdrop{background:rgba(8,8,24,.6)}
+.pbox{position:relative;padding:26px 22px 22px;text-align:center}
+.pclose{position:absolute;top:10px;right:10px;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.ptitle{margin:0 0 14px;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--mut);font-weight:700}
+.pav{width:96px;height:96px;border-radius:50%;display:block;margin:0 auto 14px;border:3px solid var(--acc)}
+.pinfo{margin:0;text-align:left;display:grid;gap:10px}
+.pinfo div{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:8px}
+.pinfo dt{color:var(--mut);font-size:13px}
+.pinfo dd{margin:0;font-weight:700;font-size:14px;text-align:right;overflow-wrap:anywhere}
+#pform{text-align:left;margin-top:6px}
+.plabel{margin:14px 0 6px;font-size:13px;font-weight:600;color:var(--mut)}
+.pavs{display:flex;flex-wrap:wrap;gap:10px}
+.pavs label{margin:0;cursor:pointer;border-radius:50%}
+.pavs input{position:absolute;opacity:0;pointer-events:none}
+.pavs img{display:block;width:56px;height:56px;border-radius:50%;border:3px solid transparent}
+.pavs input:checked+img{border-color:var(--acc)}
+.prow{display:flex;align-items:center;gap:10px}
+.prow .abtn{flex:1}
+.prow .plink{margin:14px 0 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media (max-width:640px){.dc{flex-wrap:wrap;padding:20px}.dc-btn{width:100%;justify-content:center}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Playverse games", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://playversegames.github.io/cricket-rush/", "name": "Cricket Rush"}, {"@type": "ListItem", "position": 2, "url": "https://playversegames.github.io/clue-rush/", "name": "Clue Rush"}, {"@type": "ListItem", "position": 3, "url": "https://playversegames.github.io/time-snap/", "name": "Time Snap"}, {"@type": "ListItem", "position": 4, "url": "https://playversegames.github.io/last-light/", "name": "Last Light"}, {"@type": "ListItem", "position": 5, "url": "https://playversegames.github.io/sub-heist/", "name": "Sub Heist"}, {"@type": "ListItem", "position": 6, "url": "https://playversegames.github.io/drop-four/", "name": "Drop Four"}, {"@type": "ListItem", "position": 7, "url": "https://playversegames.github.io/xo-duel/", "name": "X-O Duel"}, {"@type": "ListItem", "position": 8, "url": "https://playversegames.github.io/slither-rush/", "name": "Slither Rush"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Playverse", "url": "https://playversegames.github.io/"}</script>
+</head>
+<body class="load">
+<div class="orb o1"></div><div class="orb o2"></div>
+<main>
+<nav><div class="brand">Play<b>verse</b></div><div class="navr"><button class="pbtn" id="pbtn" type="button" hidden aria-label="Open your profile"><img id="pbtnimg" alt="" width="40" height="40"></button><button class="tbtn" id="tbtn" aria-label="Toggle theme">🌙</button></div></nav>
+<section class="hero">
+<h1 class="logo">PLAYVERSE</h1>
+<p class="tag">One universe. Endless games with friends.</p>
+<p class="desc">Playverse is a studio of fast, friendly multiplayer games — cricket, word mysteries, board battles and more. Create a room, share the code, and play together on separate phones in seconds.</p>
+<div class="cta">
+<div class="auth" id="authbox">
+<div class="atabs" role="tablist"><button type="button" class="atab on" id="tabin" role="tab" aria-selected="true">Log in</button><button type="button" class="atab" id="tabup" role="tab" aria-selected="false">Sign up</button></div>
+<form id="aform" novalidate>
+<label for="fuser">Username<input id="fuser" autocomplete="username" maxlength="16" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="4 to 16 letters, numbers, _"></label>
+<label for="fdisp" id="fdwrap" hidden>Display name<input id="fdisp" maxlength="24" autocomplete="nickname" placeholder="What other players will see"></label>
+<label for="fpass">Password<input id="fpass" type="password" autocomplete="current-password" placeholder="At least 8 characters"></label>
+<label class="show"><input type="checkbox" id="fshow"> Show password</label>
+<button class="abtn" id="fgo" type="submit">Log in</button>
+<span class="hint" id="hint" role="status" aria-live="polite">Log in to unlock all games</span>
+<p class="lost" id="lost">Lost your password? <a href="https://discord.gg/QmFJFek86z" target="_blank" rel="noopener">Join our Discord server</a> and ask an admin to reset it.</p>
+</form>
+</div>
+</div>
+<div class="who" id="who" style="display:none"><span id="nm"></span></div>
+</section>
+
+<section class="gamesec" id="gamesec">
+<h2>Play now</h2>
+<div class="row" id="games"></div>
+<noscript><p class="desc">Turn on JavaScript to see the games. Direct links: <a href="cricket-rush/">Cricket Rush</a>, <a href="clue-rush/">Clue Rush</a>, <a href="time-snap/">Time Snap</a>, <a href="last-light/">Last Light</a>, <a href="sub-heist/">Sub Heist</a>, <a href="drop-four/">Drop Four</a>, <a href="xo-duel/">X-O Duel</a>, <a href="slither-rush/">Slither Rush</a>.</p></noscript>
+</section>
+<section>
+<h2>Coming soon</h2>
+<div class="row" id="soon"></div>
+</section>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="dc-logo" viewBox="0 0 24 24"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></symbol></svg>
+<section class="dc" aria-label="Join the Playverse Discord server">
+<div class="dc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#dc-logo"/></svg></div>
+<div class="dc-body">
+<span class="dc-eye"><i></i>Playverse Lobby</span>
+<h3 class="dc-title">Your squad is waiting on Discord</h3>
+<p class="dc-text">Find players for a quick match, share your best scores, report bugs and help decide which game we build next.</p>
+<div class="dc-tags"><span>🎮 Find players</span><span>🐞 Report bugs</span><span>💡 Suggest games</span></div>
+</div>
+<a class="dc-btn" href="https://discord.gg/QmFJFek86z" target="_blank" rel="noopener" aria-label="Join the Playverse Discord server"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#dc-logo"/></svg>Enter the Lobby</a>
+</section>
+<footer>© Playverse · Made for friends · <a href="privacy.html" style="color:inherit">Privacy</a><br><span>🐞 Found a bug? Message us on Discord: <button type="button" class="footcopy" data-copy="dryer0531" aria-label="Copy Discord username dryer0531">dryer0531</button> <span class="cxcp" role="status" aria-live="polite"></span></span></footer>
+</main>
+
+<script>
+/* ===== EDIT THESE ===== */
+const BASE = "https://playversegames.github.io/";
+/* Add a new game = add one line. Add a "coming soon" card = add one line to SOON. */
+const GAMES = [
+ {n:"Cricket Rush",d:"Head-tail hand cricket, tournaments & teams",e:"🏏",c:["#11998e","#38ef7d"],u:"cricket-rush/"},
+ {n:"Clue Rush",d:"Give clues. Find the imposter.",e:"🔎",c:["#f7971e","#ffd200"],u:"clue-rush/"},
+ {n:"Time Snap",d:"Stop the hidden clock at the exact moment",e:"⏱️",c:["#00c6ff","#6c5cff"],u:"time-snap/"},
+ {n:"Last Light",d:"Survive the dark together",e:"🔦",c:["#232526","#6a6a8e"],u:"last-light/"},
+ {n:"Sub Heist",d:"Sneak, dive and steal the loot",e:"🚤",c:["#2193b0","#6dd5ed"],u:"sub-heist/"},
+ {n:"Drop Four",d:"Connect four online with a friend",e:"🔴",c:["#cb2d3e","#ef473a"],u:"drop-four/"},
+ {n:"X-O Duel",d:"Best of 3 tic-tac-toe showdown",e:"⭕",c:["#8e2de2","#4a00e0"],u:"xo-duel/"},
+ {n:"Slither Rush",d:"Eat glowing orbs to grow. Don’t crash!",e:"🐍",c:["#56ab2f","#a8e063"],u:"slither-rush/"}
+];
+const SOON = [
+ {n:"Coming soon",d:"A new game is on the way",e:"❓"},
+ {n:"Coming soon",d:"A new game is on the way",e:"✨"},
+ {n:"Coming soon",d:"A new game is on the way",e:"🎮"}
+];
+/* ====================== */
+const $=id=>document.getElementById(id), root=document.documentElement;
+let signedIn=false;
+
+/* Theme: shared across all games via localStorage "pv-theme" */
+function setTheme(t){root.dataset.theme=t;try{localStorage.setItem("pv-theme",t)}catch(e){}$("tbtn").textContent=t==="dark"?"☀️":"🌙"}
+let saved=null;try{saved=localStorage.getItem("pv-theme")}catch(e){}
+setTheme(saved||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));
+$("tbtn").onclick=()=>setTheme(root.dataset.theme==="dark"?"light":"dark");
+$("aform").onsubmit=e=>{e.preventDefault();$("hint").textContent="Sign-in could not load. Check your connection and reload the page."};
+
+function card(g,soon){
+ const a=document.createElement(soon?"div":"a");a.className="g"+(soon?" soon":"");
+ if(!soon){a.href=BASE+g.u;a.onclick=e=>{if(!signedIn){e.preventDefault();const h=$("hint");h.textContent="Log in or sign up to play";h.classList.remove("pulse");void h.offsetWidth;h.classList.add("pulse");$("fuser").focus();$("fuser").scrollIntoView({block:"center",behavior:"smooth"})}}}
+ const bg=soon?"linear-gradient(135deg,var(--line),var(--card))":`linear-gradient(135deg,${g.c[0]},${g.c[1]})`;
+ a.innerHTML=`<div class="art" style="background:${bg}">${g.e}</div><div class="info"><b>${g.n}</b><span>${g.d}</span>${soon?'<em class="badge">Stay tuned</em>':'<em class="play">Play ▶</em>'}</div>`;
+ return a;
+}
+GAMES.forEach(g=>$("games").append(card(g)));
+SOON.forEach(g=>$("soon").append(card(g,1)));
+
+setTimeout(function(){if(document.body.classList.contains("load"))document.body.className="out"},5000);
+function show(p){
+ signedIn=!!p;
+ document.body.className=p?"in":"out";
+ $("who").style.display=p?"flex":"none";
+ $("pbtn").hidden=!p;
+ if(p){$("nm").textContent="Hi, "+p.displayName;$("pbtnimg").src=p.avatarSrc}
+ else{$("nm").textContent="";$("pbtnimg").removeAttribute("src")}
+}
+</script>
+<script type="module">
+import{watch,signUp,logIn,logOut,updateMyProfile,avatarSrc,AVATARS,usernameError,passwordError,displayError}from"./pv-auth.js";
+const $=id=>document.getElementById(id);
+const hint=$("hint");
+let mode="in",me=null;
+
+const say=(m,bad)=>{hint.textContent=m;hint.classList.toggle("err",!!bad)};
+const safeNext=n=>{if(!n)return null;try{const u=new URL(n,location.origin);if(u.origin!==location.origin||!u.pathname.startsWith("/")||u.pathname.startsWith("//"))return null;return u.pathname+u.search+u.hash}catch(e){return null}};
+
+function setMode(m){
+ mode=m;
+ const up=m==="up";
+ $("tabin").classList.toggle("on",!up);$("tabup").classList.toggle("on",up);
+ $("tabin").setAttribute("aria-selected",String(!up));$("tabup").setAttribute("aria-selected",String(up));
+ $("fdwrap").hidden=!up;
+ $("lost").hidden=up;
+ $("fgo").textContent=up?"Create account":"Log in";
+ $("fpass").autocomplete=up?"new-password":"current-password";
+ say(up?"Pick a username (it cannot be changed later)":"Log in to unlock all games");
+}
+$("tabin").onclick=()=>setMode("in");
+$("tabup").onclick=()=>setMode("up");
+$("fshow").onchange=e=>{$("fpass").type=e.target.checked?"text":"password"};
+
+$("aform").onsubmit=async e=>{
+ e.preventDefault();
+ const u=$("fuser").value.trim(),p=$("fpass").value,d=$("fdisp").value.trim();
+ const err=mode==="up"?(usernameError(u)||displayError(d)||passwordError(p)):(usernameError(u)||!p?"Enter your username and password.":"");
+ if(err){say(err,true);return}
+ $("fgo").disabled=true;say("Please wait…");
+ try{mode==="up"?await signUp(u,p,d):await logIn(u,p)}
+ catch(x){say(x.message,true);$("fgo").disabled=false;return}
+ $("fpass").value="";$("fgo").disabled=false;
+};
+
+const dlg=$("pdlg");
+const fmtDate=d=>d?d.toLocaleDateString(undefined,{year:"numeric",month:"long",day:"numeric"}):"Unknown";
+function fillProfile(){
+ if(!me)return;
+ $("pav").src=avatarSrc(me.avatar);
+ $("pdisp").textContent=me.displayName;
+ $("puser").textContent=me.username;
+ $("pjoin").textContent=fmtDate(me.createdAt);
+}
+function viewMode(){$("pview").hidden=false;$("pform").hidden=true;$("pmsg").textContent=""}
+function editMode(){
+ $("pview").hidden=true;$("pform").hidden=false;$("pmsg").textContent="";$("pmsg").classList.remove("err");
+ $("pname").value=me.displayName;
+ $("pavs").innerHTML="";
+ Object.entries(AVATARS).forEach(([id,a])=>{
+  const l=document.createElement("label"),r=document.createElement("input"),i=document.createElement("img");
+  r.type="radio";r.name="pavatar";r.value=id;r.checked=id===me.avatar;
+  i.src=a.src;i.alt=a.name;
+  l.append(r,i);$("pavs").append(l);
+ });
+ $("pname").focus();
+}
+$("pbtn").onclick=()=>{if(!me)return;fillProfile();viewMode();dlg.showModal()};
+$("pclose").onclick=()=>dlg.close();
+dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
+$("pedit").onclick=editMode;
+$("pcancel").onclick=viewMode;
+$("pout").onclick=async()=>{dlg.close();await logOut()};
+$("pform").onsubmit=async e=>{
+ e.preventDefault();
+ const name=$("pname").value.trim(),sel=document.querySelector('input[name="pavatar"]:checked');
+ const err=displayError(name);
+ const pm=$("pmsg");
+ if(err){pm.textContent=err;pm.classList.add("err");return}
+ $("psave").disabled=true;pm.classList.remove("err");pm.textContent="Saving…";
+ try{await updateMyProfile({displayName:name,avatar:sel?sel.value:me.avatar})}
+ catch(x){pm.textContent=x.message;pm.classList.add("err");$("psave").disabled=false;return}
+ $("psave").disabled=false;fillProfile();viewMode();
+};
+
+watch(p=>{
+ me=p;
+ if(p){
+  const n=safeNext(new URLSearchParams(location.search).get("next"));
+  if(n){location.replace(n);return}
+  show({displayName:p.displayName,avatarSrc:avatarSrc(p.avatar)});
+  if(dlg.open)fillProfile();
+ }else{
+  if(dlg.open)dlg.close();
+  show(null);
+  $("fgo").disabled=false;
+  setMode(mode);
+ }
+});
+</script>
+<dialog id="pdlg" aria-labelledby="ptitle">
+<div class="pbox">
+<button type="button" class="pclose" id="pclose" aria-label="Close">✕</button>
+<p class="ptitle" id="ptitle">Your profile</p>
+<img class="pav" id="pav" alt="Your profile picture" width="96" height="96">
+<dl class="pinfo">
+<div><dt>Display name</dt><dd id="pdisp"></dd></div>
+<div><dt>Username</dt><dd id="puser"></dd></div>
+<div><dt>Joined</dt><dd id="pjoin"></dd></div>
+</dl>
+<div id="pview">
+<button type="button" class="abtn" id="pedit">Edit profile</button>
+<button type="button" class="plink" id="pout">Sign out</button>
+</div>
+<form id="pform" hidden novalidate>
+<label for="pname">Display name<input id="pname" maxlength="24" autocomplete="nickname"></label>
+<p class="plabel">Profile picture</p>
+<div class="pavs" id="pavs" role="radiogroup" aria-label="Profile picture"></div>
+<div class="prow"><button type="submit" class="abtn" id="psave">Save</button><button type="button" class="plink" id="pcancel">Cancel</button></div>
+<span class="hint" id="pmsg" role="status" aria-live="polite"></span>
+</form>
+</div>
+</dialog>
+<script>document.addEventListener("click",function(e){var b=e.target.closest("[data-copy]");if(!b)return;var t=b.dataset.copy,s=b.parentNode.querySelector(".cxcp");function say(m){if(s){s.textContent=m;setTimeout(function(){s.textContent=""},2000)}}function ok(){say("(copied ✓)")}function no(){say("(copy failed, please type it)")}try{navigator.clipboard.writeText(t).then(ok,no)}catch(x){no()}});</script>
+</body>
+</html>
